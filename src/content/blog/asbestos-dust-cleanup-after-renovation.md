@@ -2,7 +2,7 @@
 title: "Asbestos Dust Cleanup After a Renovation: Who Can Do It and Why Not You"
 navTitle: "Asbestos Dust Cleanup After a"
 metaTitle: "Asbestos Dust Cleanup After Renovation: What to Do"
-metaDescription: "Asbestos dust after a renovation or demolition is not a vacuum-and-sweep job. See why it's usually licensed work in Victoria, and how bagging and clearance work."
+metaDescription: "Asbestos dust after a renovation or demolition is not a vacuum-and-sweep job. Why it is usually licensed work in Victoria, and how bagging and clearance work."
 primaryKeyword: "asbestos dust"
 secondaryKeywords: "asbestos contaminated dust, asbestos dust cleanup, asbestos dust after renovation, asbestos dust in house, asbestos dust clearance"
 publishedDate: "2026-12-06"

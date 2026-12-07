@@ -2,7 +2,7 @@
 title: "Asbestos Switchboard: What to Do Before Anyone Drills Your Meter Board"
 navTitle: "Asbestos Switchboard: What to"
 metaTitle: "Asbestos Switchboard: What to Do Before Any Work"
-metaDescription: "An old asbestos switchboard or meter board needs a lab test before anyone drills it. See why electricians must know first, who does what, and the minimum job cost."
+metaDescription: "An old asbestos switchboard or meter board needs a lab test before anyone drills it. Why your electrician must know first, and the minimum job cost."
 primaryKeyword: "asbestos switchboard"
 secondaryKeywords: "asbestos meter board, asbestos switchboard test, old switchboard asbestos, asbestos switchboard removal, asbestos switchboard Geelong"
 publishedDate: "2026-11-27"

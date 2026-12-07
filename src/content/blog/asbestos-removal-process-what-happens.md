@@ -2,7 +2,7 @@
 title: "The Asbestos Removal Process: What Happens From First Test to Clearance"
 navTitle: "The Asbestos Removal Process:"
 metaTitle: "Asbestos Removal Process in Victoria, Step by Step"
-metaDescription: "The asbestos removal process in Victoria from first test to clearance: quotes, WorkSafe notice, the day itself, wrapping, disposal and the clearance certificate."
+metaDescription: "The asbestos removal process in Victoria from first test to clearance: quotes, WorkSafe notice, the day itself, wrapping, disposal and clearance."
 primaryKeyword: "asbestos removal process"
 secondaryKeywords: "how long does asbestos removal take, asbestos removal steps, WorkSafe asbestos notification, asbestos removal on the day, asbestos clearance certificate, asbestos removal Geelong"
 publishedDate: "2026-11-26"

@@ -2,7 +2,7 @@
 title: "Asbestos Removal Quote: What a Proper Victorian Quote Should Show"
 navTitle: "Asbestos Removal Quote: What a"
 metaTitle: "Asbestos Removal Quote: What a Victorian Quote Must Show"
-metaDescription: "Comparing an asbestos removal quote in Victoria? Check the licence number and class, scope, disposal, WorkSafe notice, clearance certificate and GST before you sign."
+metaDescription: "Comparing an asbestos removal quote in Victoria? Check the licence number and class, scope, disposal, WorkSafe notice, clearance and GST before you sign."
 primaryKeyword: "asbestos removal quote"
 secondaryKeywords: "asbestos removal quote Victoria, asbestos removal quote checklist, compare asbestos removal quotes, asbestos removal minimum charge, asbestos clearance certificate quote, asbestos removal red flags"
 publishedDate: "2026-11-24"
